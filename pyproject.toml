@@ -50,10 +50,10 @@ dev-flake8 = [
   "pydoclint == 0.12.1",
   "pydocstyle == 6.3.0",
 ]
-dev-formatting = ["black == 26.10.1", "isort == 9.0.2"]
+dev-formatting = ["black == 26.12.0", "isort == 9.0.2"]
 dev-mkdocs = [
   "Markdown == 3.11.5",
-  "black == 26.10.1",
+  "black == 26.12.0",
   "mike == 2.2.0",
   "mkdocs-gen-files == 0.6.1",
   "mkdocs-literate-nav == 0.6.3",
@@ -64,13 +64,13 @@ dev-mkdocs = [
   "frequenz-repo-config[lib] == 0.19.0",
 ]
 dev-mypy = [
-  "mypy == 2.4.1",
+  "mypy == 2.5.0",
   "types-Markdown == 3.11.5.20261229",
   # For checking the noxfile, docs/ script, and tests
   "griffe-frequenz-core[dev-mkdocs,dev-noxfile,dev-pytest]",
 ]
 dev-noxfile = [
-  "nox == 2026.10.20",
+  "nox == 2026.12.24",
   "frequenz-repo-config[lib] == 0.19.0",
 ]
 dev-pylint = [
@@ -80,7 +80,7 @@ dev-pylint = [
 ]
 dev-pytest = [
   "pytest == 9.2.0",
-  "pylint == 4.1.4",       # We need this to check for the examples
+  "pylint == 4.2.1",       # We need this to check for the examples
   "frequenz-repo-config[extra-lint-examples] == 0.19.0",
   "pytest-mock == 3.17.0",
   "pytest-asyncio == 1.5.0",
@@ -89,7 +89,7 @@ dev-pytest = [
   # helpers to check that the documentation matches the runtime warnings. We pin
   # the exact version we last tested with, so when Dependabot bumps it, we know
   # we need to check that the extension still works with the new release.
-  "frequenz-core == 1.6.0",
+  "frequenz-core == 1.7.0",
   # tests/test_decorator.py runs the real decorator to check which calls it
   # accepts. `warnings.deprecated` is only available on Python 3.13 or later.
   "typing-extensions == 4.16.0",
